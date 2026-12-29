@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "d6655704bd4a",
+  "title": "飞翔的魔女",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-春季番/飞翔的魔女 (2016)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "飞翔的魔女 第9话 明天的明天就在现在",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2018-06-12",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep212289",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1370000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 212289,
+        "cid": 41312134,
+        "bvid": "BV1Ff4y1K75x",
+        "season_id": 5617,
+        "title": "9",
+        "long_title": "明天的明天就在现在",
+        "duration_ms": 1370000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

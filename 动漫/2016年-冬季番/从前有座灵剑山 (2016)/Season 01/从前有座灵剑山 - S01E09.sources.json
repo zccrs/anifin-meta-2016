@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "9ab32230d0bf",
+  "title": "从前有座灵剑山",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-冬季番/从前有座灵剑山 (2016)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "从前有座灵剑山 第9话 无相剑骨初露锋芒",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-03-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep84640",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1485000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 84640,
+        "cid": 461939323,
+        "bvid": "BV1Ws411Q7Ce",
+        "season_id": 3042,
+        "title": "9",
+        "long_title": "无相剑骨初露锋芒",
+        "duration_ms": 1485000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
