@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "0211c0fd0a55",
+  "title": "乌龙派出所 THE FINAL 两津勘吉最后的一天",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/乌龙派出所 THE FINAL 两津勘吉最后的一天 (2016)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "第1话丨香取慎吾丨乌龙派出所(こちら葛飾区亀有公園前派出所).2009",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1kcHezKENg",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "万万不可与人知道",
+        "play": 4110,
+        "duration_ms": 3703000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1kcHezKENg",
+        "title": "第1话丨香取慎吾丨乌龙派出所(こちら葛飾区亀有公園前派出所).2009",
+        "long_title": "",
+        "duration_ms": 3703000,
+        "author": "万万不可与人知道",
+        "play": 4110
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

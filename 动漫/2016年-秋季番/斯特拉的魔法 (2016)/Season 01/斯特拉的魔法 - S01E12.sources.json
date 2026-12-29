@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "61ce89f13d4d",
+  "title": "斯特拉的魔法",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-秋季番/斯特拉的魔法 (2016)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "斯特拉的魔法 第12话 重回初心",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-12-19",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep96249",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1418000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 96249,
+        "cid": 12450456,
+        "bvid": "BV1Vs411a77W",
+        "season_id": 5540,
+        "title": "12",
+        "long_title": "重回初心",
+        "duration_ms": 1418000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

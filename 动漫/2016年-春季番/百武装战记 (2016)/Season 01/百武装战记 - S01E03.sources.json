@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "91a9fde41cba",
+  "title": "百武装战记",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-春季番/百武装战记 (2016)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "百武装战记 第3话 变体觉醒",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-04-18",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep86468",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1446500
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 86468,
+        "cid": 11286669,
+        "bvid": "BV1Fs41167b5",
+        "season_id": 3463,
+        "title": "3",
+        "long_title": "变体觉醒",
+        "duration_ms": 1446500
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

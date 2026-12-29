@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "5e3fffd26704",
+  "title": "红伤骑士X",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/红伤骑士X (2016)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "红伤骑士X 第7话 Quadrophenia",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-08-16",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep91308",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1446059
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 91308,
+        "cid": 11166518,
+        "bvid": "BV19s411r7n6",
+        "season_id": 5037,
+        "title": "7",
+        "long_title": "Quadrophenia",
+        "duration_ms": 1446059
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

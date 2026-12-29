@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "e3367acd4f13",
+  "title": "生死回放",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-秋季番/生死回放 (2016)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "生死回放 3",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1L6ytYxEDb",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "bili_513957672",
+        "play": 2440,
+        "duration_ms": 567000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1L6ytYxEDb",
+        "title": "生死回放 3",
+        "long_title": "",
+        "duration_ms": 567000,
+        "author": "bili_513957672",
+        "play": 2440
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "916c70737357",
+  "title": "双月之城",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-冬季番/双月之城 (2016)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "双月之城 第13话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-09-08",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep95774",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1131000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 95774,
+        "cid": 10056631,
+        "bvid": "BV1ds4116731",
+        "season_id": 3588,
+        "title": "13",
+        "long_title": "",
+        "duration_ms": 1131000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

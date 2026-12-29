@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "1ae6d80c7a5c",
+  "title": "时间飞船24",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-秋季番/时间飞船24 (2016)",
+  "season": 1,
+  "episode": 24,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "时间飞船24 第24话 天才达·芬奇是最后一集！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-03-18",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep102391",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1401000
+      },
+      "episode": 24,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 24,
+        "ep_id": 102391,
+        "cid": 15259644,
+        "bvid": "BV1hx411r7FG",
+        "season_id": 5510,
+        "title": "24",
+        "long_title": "天才达·芬奇是最后一集！",
+        "duration_ms": 1401000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

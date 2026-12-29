@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "b0d01f020710",
+  "title": "枪灵计划",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-秋季番/枪灵计划 (2016)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "枪灵计划 第7话 困战！夜玫瑰与白狼的能力",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-02-07",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep101546",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 743623
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 101546,
+        "cid": 13920452,
+        "bvid": "BV12x41117Pf",
+        "season_id": 5860,
+        "title": "7",
+        "long_title": "困战！夜玫瑰与白狼的能力",
+        "duration_ms": 743623
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "b0d01f020710",
+  "title": "枪灵计划",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-秋季番/枪灵计划 (2016)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "枪灵计划 第1话 觉醒！传说中的枪灵再现",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2017-01-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep98707",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 688000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 98707,
+        "cid": 12463924,
+        "bvid": "BV1Vs411a7mW",
+        "season_id": 5860,
+        "title": "1",
+        "long_title": "觉醒！传说中的枪灵再现",
+        "duration_ms": 688000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

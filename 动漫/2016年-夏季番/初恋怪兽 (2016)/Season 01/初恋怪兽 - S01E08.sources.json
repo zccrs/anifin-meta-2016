@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "11570d067858",
+  "title": "初恋怪兽",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/初恋怪兽 (2016)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "初恋怪兽 第8话 奏的电话咨询室",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-08-20",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep90942",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1420000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 90942,
+        "cid": 9610933,
+        "bvid": "BV15s411k7H1",
+        "season_id": 5018,
+        "title": "8",
+        "long_title": "奏的电话咨询室",
+        "duration_ms": 1420000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

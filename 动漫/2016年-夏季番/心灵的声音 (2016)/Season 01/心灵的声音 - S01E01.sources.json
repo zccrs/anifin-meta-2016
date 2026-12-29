@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "50f616835c74",
+  "title": "心灵的声音",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/心灵的声音 (2016)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【中字】心灵的声音 S02E01 孝子2",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1WATF6dEwx",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "顺其自然lys",
+        "play": 5246,
+        "duration_ms": 545000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1WATF6dEwx",
+        "title": "【中字】心灵的声音 S02E01 孝子2",
+        "long_title": "",
+        "duration_ms": 545000,
+        "author": "顺其自然lys",
+        "play": 5246
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

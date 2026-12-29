@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "93e41f42e2aa",
+  "title": "石膏男孩",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-冬季番/石膏男孩 (2016)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "石膏男孩 第3话 内穆尔公爵 朱利亚诺・德・美第奇",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-01-22",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep83237",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 470111
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 83237,
+        "cid": 10705504,
+        "bvid": "BV19s411R7jt",
+        "season_id": 3100,
+        "title": "3",
+        "long_title": "内穆尔公爵 朱利亚诺・德・美第奇",
+        "duration_ms": 470111
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

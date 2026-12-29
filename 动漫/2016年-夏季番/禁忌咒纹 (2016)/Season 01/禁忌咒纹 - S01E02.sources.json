@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "96ba8185498c",
+  "title": "禁忌咒纹",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/禁忌咒纹 (2016)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "Taboo Tattoo－禁忌咒纹－ 第2话 突袭",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-07-11",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep91140",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1446375
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 91140,
+        "cid": 11146409,
+        "bvid": "BV1Ws411y7gj",
+        "season_id": 5031,
+        "title": "2",
+        "long_title": "突袭",
+        "duration_ms": 1446375
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "5e3fffd26704",
+  "title": "红伤骑士X",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/红伤骑士X (2016)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "红伤骑士X 第8话 To Be Someone",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-08-23",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep91309",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1439126
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 91309,
+        "cid": 11166534,
+        "bvid": "BV16s411k7Dv",
+        "season_id": 5037,
+        "title": "8",
+        "long_title": "To Be Someone",
+        "duration_ms": 1439126
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

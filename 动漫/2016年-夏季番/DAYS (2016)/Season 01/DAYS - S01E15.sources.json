@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "9c3415a4f987",
+  "title": "DAYS 足球日",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/DAYS (2016)",
+  "season": 1,
+  "episode": 15,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "DAYS 第15话 无法再待在圣迹",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-10-15",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep91022",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1445000
+      },
+      "episode": 15,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 15,
+        "ep_id": 91022,
+        "cid": 11012023,
+        "bvid": "BV1hs411474d",
+        "season_id": 5063,
+        "title": "15",
+        "long_title": "无法再待在圣迹",
+        "duration_ms": 1445000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

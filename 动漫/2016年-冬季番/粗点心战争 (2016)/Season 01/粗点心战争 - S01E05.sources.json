@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "4418e50cafe5",
+  "title": "粗点心战争",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-冬季番/粗点心战争 (2016)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "粗点心战争 第5话 瓶装汽水粉与贝贝星干脆面与…/抽奖点心面与小心酸葡萄与…",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-02-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep83843",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1470000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 83843,
+        "cid": 10706628,
+        "bvid": "BV1Bs411X7Es",
+        "season_id": 3120,
+        "title": "5",
+        "long_title": "瓶装汽水粉与贝贝星干脆面与…/抽奖点心面与小心酸葡萄与…",
+        "duration_ms": 1470000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

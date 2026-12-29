@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "0b7baabada79",
+  "title": "梦之祭",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/梦之祭 (2016)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "梦之祭 第7话 KUROFUNE来袭！！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-11-11",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep96107",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1440346
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 96107,
+        "cid": 11498941,
+        "bvid": "BV1rs411x7Eh",
+        "season_id": 5512,
+        "title": "7",
+        "long_title": "KUROFUNE来袭！！",
+        "duration_ms": 1440346
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

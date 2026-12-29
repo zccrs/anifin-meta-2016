@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "9b385361d65e",
+  "title": "无头骑士异闻录×2 结",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-冬季番/无头骑士异闻录×2 结 (2016)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "无头骑士异闻录×2 结 第7话 犬猿之仲",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-02-20",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep84275",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1440367
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 84275,
+        "cid": 10707155,
+        "bvid": "BV1Ys41197nL",
+        "season_id": 3101,
+        "title": "7",
+        "long_title": "犬猿之仲",
+        "duration_ms": 1440367
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

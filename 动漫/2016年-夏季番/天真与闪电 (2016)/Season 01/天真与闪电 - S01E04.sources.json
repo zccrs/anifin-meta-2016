@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "1eacbd1d4bde",
+  "title": "天真与闪电",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/天真与闪电 (2016)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "天真与闪电 第4话 讨厌的蔬菜和切丁奶汁烤菜",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-07-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep91118",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1417000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 91118,
+        "cid": 10948335,
+        "bvid": "BV1Ws411176G",
+        "season_id": 5029,
+        "title": "4",
+        "long_title": "讨厌的蔬菜和切丁奶汁烤菜",
+        "duration_ms": 1417000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

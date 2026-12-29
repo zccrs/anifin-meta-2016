@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "264657fbebfa",
+  "title": "NEW GAME!",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/NEW GAME! (2016)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "NEW GAME! 第6话 发售……中止？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-08-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep91284",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1420000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 91284,
+        "cid": 11090360,
+        "bvid": "BV1Ms411y7J3",
+        "season_id": 5027,
+        "title": "6",
+        "long_title": "发售……中止？",
+        "duration_ms": 1420000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

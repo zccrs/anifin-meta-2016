@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "1ae6d80c7a5c",
+  "title": "时间飞船24",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-秋季番/时间飞船24 (2016)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "时间飞船24 第12话 时空管理局 Cosmo Garage24",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-12-17",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep96071",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1430000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 96071,
+        "cid": 12388885,
+        "bvid": "BV1Ys411e7au",
+        "season_id": 5510,
+        "title": "12",
+        "long_title": "时空管理局 Cosmo Garage24",
+        "duration_ms": 1430000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

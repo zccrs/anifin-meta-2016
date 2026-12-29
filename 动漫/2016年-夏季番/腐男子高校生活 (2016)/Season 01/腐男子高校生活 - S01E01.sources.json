@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "d16a6727a9af",
+  "title": "腐男子高校生活",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/腐男子高校生活 (2016)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "男子高校生活 第1话 腐男子高中生的日常",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-07-05",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep90838",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 210000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 90838,
+        "cid": 12934831,
+        "bvid": "BV1Ps411i7fZ",
+        "season_id": 5033,
+        "title": "1",
+        "long_title": "腐男子高中生的日常",
+        "duration_ms": 210000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

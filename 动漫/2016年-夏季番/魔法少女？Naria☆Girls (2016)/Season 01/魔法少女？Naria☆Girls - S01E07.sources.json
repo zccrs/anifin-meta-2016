@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "e1d77676489c",
+  "title": "魔法少女？Naria☆Girls",
+  "year": "2016",
+  "tmdb": "",
+  "path": "动漫/2016年-夏季番/魔法少女？Naria☆Girls (2016)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "魔法少女？Naria☆Girls 第7话 暑假在稻穗家别墅里度假？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2016-08-17",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep91387",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 510000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 91387,
+        "cid": 9530482,
+        "bvid": "BV1Ts411k7u7",
+        "season_id": 5040,
+        "title": "7",
+        "long_title": "暑假在稻穗家别墅里度假？",
+        "duration_ms": 510000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
